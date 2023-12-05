@@ -1,0 +1,83 @@
+﻿@model online_exam.Models.User
+
+@{
+    ViewData["Title"] = "Signup";
+}
+
+<h1>Signup</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+       
+        <form asp-controller="Login" asp-action="Signup" method="post">
+            <input type="hidden" asp-for="UserId" />
+
+            <div class="form-group">
+                <label for="FirstName">FristNme</label>
+                <input type="text" asp-for="FirstName" Required />
+                <span class="text-danger" @Html.ValidationMessageFor(model=>model.FirstName,"" ) </span>
+            </div>
+            <hr />
+            <div class="form-group">
+                <label for="LastName">LastName</label>
+                <input type="text" asp-for="LastName" Required />
+                <span class="text-danger" @Html.ValidationMessageFor(model => model.LastName, "")</span>
+            </div>
+            <hr />
+            <div class="form-group">
+                <label for="PhoneNumber">PhoneNumber</label>
+                <input type="text" asp-for="PhoneNumber" Required />
+                <span class="text-danger" @Html.ValidationMessageFor(model => model.PhoneNumber, "")</span>
+            </div>
+            <hr />
+            <div class="form-group">
+                <label for="Email">Email</label>
+                <input type="text" asp-for="Email" Required />
+                <span class="text-danger" @Html.ValidationMessageFor(model => model.Email, "")</span>
+            </div>
+            <hr />
+            <div class="form-group">
+                <label for="Password">Password</label>
+                <input type="text" asp-for="Password" Required />
+                <span class="text-danger" @Html.ValidationMessageFor(model => model.Password, "")</span>
+            </div>
+            <hr />
+            <div class="form-group">
+                <label for="RepeatPassword">RepeatPassword</label>
+                <input type="text" asp-for="RepeatPassword" Required />
+                <span class="text-danger" @Html.ValidationMessageFor(model => model.RepeatPassword, "")</span>
+            </div>
+            <hr />
+            <div class="form-group">
+                <label for="UserType">UserType</label>
+                <input type="text" asp-for="UserType" Required />
+                <span class="text-danger" @Html.ValidationMessageFor(model => model.UserType, "")</span>
+            </div>
+            <hr />
+            <div class="form-group" role="button" tabindex="0">
+                <div class="form-group">
+                    <span class="form-group">
+                        <img height="24" width="24" alt="" class="xz74otr" referrerpolicy="origin-when-cross-origin" src="https://static.xx.fbcdn.net/rsrc.php/v3/yC/r/a6OjkIIE-R0.png">
+                    </span>
+                    <span class="form-group" dir="auto">
+                        <span class="form-group">Photo</span>
+                        <span class="text-danger" @Html.ValidationMessageFor(model => model.Photo, "")</span>
+                    </span>
+                </div>
+                <div class="form-group" data-visualcompletion="ignore"></div>
+                <!-- Add the file input for photo upload -->
+                <input type="file" asp-for="Photo" name="photo" accept="image/*">
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-controller="Login"  asp-action="Signin">Back to Signin</a>
+</div>
+

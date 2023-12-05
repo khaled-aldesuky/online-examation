@@ -1,0 +1,32 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+namespace online_exam.Models;
+
+public partial class User
+{
+    public int UserId { get; set; }
+    [Required]
+    public string FirstName { get; set; }
+    [Required]
+    public string LastName { get; set; }
+    public string PhoneNumber { get; set; }
+    [Required]
+
+    public string Email { get; set; }
+
+    [Required]
+    public string Password { get; set; }
+    
+    
+    [Required]
+    public string RepeatPassword { get; set; }
+
+    [Required]
+    public string UserType { get; set; }
+
+    [Required]
+    public string Photo { get; set; }
+
+    public virtual ICollection<UserExamAttempt> UserExamAttempts { get; set; } = new List<UserExamAttempt>();
+}
