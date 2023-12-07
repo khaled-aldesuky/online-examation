@@ -26,12 +26,36 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam
 build_property._RazorSourceGeneratorDebug = 
 
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Dashboard/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXERhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Dashboard/Exam.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXEV4YW0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Dashboard/PreviousExam.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXFByZXZpb3VzRXhhbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Dashboard/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXFByb2ZpbGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Login/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Login/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cTG9nb3V0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Login/Signin.cshtml]
@@ -57,6 +81,10 @@ build_metadata.AdditionalFiles.CssScope =
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Shared/DashBoard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXERhc2hCb2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = b-gqedcsdpmh
 
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s

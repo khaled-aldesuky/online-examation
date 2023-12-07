@@ -1,0 +1,76 @@
+﻿
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Views/Shared/DashBoard.cshtml";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/css/Dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Dashbord</title>
+</head>
+<body>
+
+    <div class="menu">
+        <ul>
+            <li class="profile">
+                <div class="photoBox">
+                    <!--
+                      Add photo with Db
+                    -->
+                </div>
+                <h2>Dashboard</h2>
+            </li>
+            <li>
+                <a class="active" asp-area="" asp-controller="Home" asp-action="Index">
+                    <i class="fas fa-home"></i>
+                    <p>Home</p>
+                </a>
+            </li>
+            <li>
+                <a asp-area="" asp-controller="Dashboard" asp-action="Profile">
+                    <i class="fas fa-user-group"></i>
+                    <p>Profile</p>
+                </a>
+            </li>
+            <li>
+                <a asp-area="" asp-controller="Dashboard" asp-action="Exam">
+                    <i class="fas fa-table"></i>
+                    <p>Exam</p>
+                </a>
+            </li>
+            <li>
+                <a asp-area="" asp-controller="Dashboard" asp-action="PreviousExam">
+                    <i class="fas fa-chart-pie"></i>
+                    <p>Previous Exams</p>
+                </a>
+            </li>
+            <li class="logout">
+                <a asp-area="" asp-controller="login" asp-action="Logout">
+                    <i class="fas fa-sign-out"></i>
+                    <p>Log Out</p>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="content">
+        <div class="title-info">
+            <p>Dashbord</p>
+            <i class="fas fa-chart-bar"></i>
+        </div>
+        <div class="data-info">
+            <div class="box">
+                <i class="fas fa-user"></i>
+                <div class="data">
+                    <p>Exam</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

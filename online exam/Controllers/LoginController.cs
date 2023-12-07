@@ -20,9 +20,14 @@ namespace online_exam.Controllers
             return View(new User());
         }
         [HttpPost]
-        public ActionResult Signup(User user)
+        public IActionResult Signup(User user)
         {
-
+            var isEmailExist = db.User.Any(x => x.Email == user.Email);
+            if (isEmailExist)
+            {
+                ModelState.AddModelError("Email", "Email is already exists");
+                return View();
+            }
             if (ModelState.IsValid)
             {
                 db.User.Add(user);
@@ -30,7 +35,6 @@ namespace online_exam.Controllers
                 return RedirectToAction("Signin", "Login");
             }
             return View(user);
-
         }
         public IActionResult Signin()
         {
@@ -44,7 +48,7 @@ namespace online_exam.Controllers
             if (User != null && User.Password == model.Password )
             {
                 HttpContext.Session.SetInt32("ID", User.UserId);
-                return RedirectToAction("index", "Home");
+                return RedirectToAction("UploadPhoto", "UploadPhoto");
             }
             else
             {
@@ -54,11 +58,11 @@ namespace online_exam.Controllers
         }
        
        
-
-        public ActionResult Logout()
+        public IActionResult Logout()
         {
-            HttpContext.Session.Clear();
-            return RedirectToAction("index", "Home");
+           //HttpContext.Session.Clear();
+            return View();
+            //return RedirectToAction("Logout", "Home");
         }
     }
 }

@@ -1,0 +1,140 @@
+﻿* {
+    padding: 0;
+    margin: 0;
+    color: #ffffff;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #001;
+    display: flex;
+}
+
+.photoBox {
+    height: 50px;
+    width: 50px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 3px solid white;
+    flex-shrink: 0;
+}
+
+    .photoBox img {
+        width: 100%;
+    }
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+    .profile h2 {
+        font-size: 30px;
+    }
+
+.menu {
+    background-color: rgba(9, 35, 77, 0.137);
+    width: 60px;
+    height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+    .menu:hover {
+        width: 260px;
+    }
+
+ul {
+    list-style: none;
+    position: relative;
+    height: 95%;
+}
+
+    ul li a {
+        display: block;
+        text-decoration: none;
+        background-color: rgba(15, 5, 59, 0.368);
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        transition: 0.5s;
+    }
+
+        ul li a:hover, .active {
+            background-color: rgba(3, 61, 61, 0.252);
+        }
+
+.logout {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+    .logout a {
+        background-color: rgb(55, 7, 17);
+    }
+
+        .logout a:hover {
+            background-color: red;
+        }
+
+ul li a i {
+    font-size: 30px;
+    color: rgb(196, 227, 243);
+}
+
+.content {
+    width: 100%;
+    margin: 10px;
+}
+
+.title-info {
+    background-color: rgb(6, 88, 116);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.data-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+    .data-info .box {
+        background-color: rgba(31, 31, 55, 0.707);
+        height: 150px;
+        flex-basis: 150px;
+        flex-grow: 1;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        transition: 0.5s;
+    }
+
+        .data-info .box:hover {
+            background-color: rgba(5, 14, 84, 0.841);
+        }
+
+        .data-info .box i {
+            font-size: 40px;
+        }
+
+        .data-info.box .data {
+            text-align: center;
+        }
+
+            .data-info.box .data span {
+                font-size: 30px;
+            }

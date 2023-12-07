@@ -1,0 +1,153 @@
+﻿
+@{
+    ViewData["Title"] = "Exam";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Exam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        fieldset {
+            margin-bottom: 20px;
+        }
+
+        label {
+            margin-right: 10px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Online Exam</h1>
+
+    <form id="examForm">
+        <fieldset>
+            <legend>Question 1</legend>
+            <p>What is the capital of France?</p>
+            <label>
+                <input type="radio" name="q1" value="paris"> Paris
+            </label>
+            <label>
+                <input type="radio" name="q1" value="london"> London
+            </label>
+            <label>
+                <input type="radio" name="q1" value="berlin"> Berlin
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Question 2</legend>
+            <p>What is the largest planet in our solar system?</p>
+            <label>
+                <input type="radio" name="q2" value="mars"> Mars
+            </label>
+            <label>
+                <input type="radio" name="q2" value="jupiter"> Jupiter
+            </label>
+            <label>
+                <input type="radio" name="q2" value="venus"> Venus
+            </label>
+        </fieldset>
+
+
+
+        <fieldset>
+            <legend>Question 3</legend>
+            <p>What is the capital of Japan?</p>
+            <label>
+                <input type="radio" name="q3" value="tokyo"> Tokyo
+            </label>
+            <label>
+                <input type="radio" name="q3" value="beijing"> Beijing
+            </label>
+            <label>
+                <input type="radio" name="q3" value="seoul"> Seoul
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Question 4</legend>
+            <p>Which planet is known as the Red Planet?</p>
+            <label>
+                <input type="radio" name="q4" value="mars"> Mars
+            </label>
+            <label>
+                <input type="radio" name="q4" value="jupiter"> Jupiter
+            </label>
+            <label>
+                <input type="radio" name="q4" value="venus"> Venus
+            </label>
+        </fieldset>
+
+        <button type="button" onclick="submitExam()">Submit Exam</button>
+    </form>
+
+    <script>
+        const answers = {
+            q1: document.querySelector('input[name="q1"]:checked'),
+            q2: document.querySelector('input[name="q2"]:checked'),
+            q3: document.querySelector('input[name="q3"]:checked'),
+            q4: document.querySelector('input[name="q4"]:checked')
+        };
+
+        if (answers.q1 && answers.q2 && answers.q3 && answers.q4) {
+            const data = {
+                question1: answers.q1.value,
+                question2: answers.q2.value,
+                question3: answers.q3.value,
+                question4: answers.q4.value
+            };
+
+
+        } else {
+            alert('Please answer all questions.');
+        }
+
+        function submitExam() {
+            const answers = {
+                q1: document.querySelector('input[name="q1"]:checked'),
+                q2: document.querySelector('input[name="q2"]:checked')
+            };
+
+            if (answers.q1 && answers.q2) {
+                const data = {
+                    question1: answers.q1.value,
+                    question2: answers.q2.value
+                };
+
+
+                fetch('submit_exam.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data),
+                })
+                    .then(response => response.json())
+                    .then(result => {
+                        alert('Exam submitted successfully!');
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                    });
+            } else {
+                alert('Please answer all questions.');
+            }
+        }
+    </script>
+</body>
+</html>

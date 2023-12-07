@@ -1,8 +1,120 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
-}
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Exam Home</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f1f1f1f00;
+            color: #333;
+        }
 
-<div class="text-center">
-    <h1 class="display-4">Hehllo</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+        header {
+            background-color: #1c1e21;
+            color: #ecf0f1;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            margin: 20px;
+            justify-content: space-between;
+            height: 100vh;
+        }
+
+        .features {
+            background-color: #fff;
+            color: #111;
+            width: 50%;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .feature-item {
+            border-radius: 20px;
+            background-color: #3498db;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .welcome-container {
+            width: 65%;
+            text-align: center;
+            padding: 70px;
+            position: relative;
+            background-color: #111;
+        }
+
+        .cta {
+            text-align: right;
+            position: absolute;
+            top: 10px;
+            right: 0px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 14px;
+            padding: 15px 30px;
+            text-decoration: none;
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn-register {
+            background-color: #27ae60;
+        }
+
+        .btn-login {
+            background-color: #3498db;
+        }
+
+
+            .btn:hover, .btn-register:hover {
+                background-color: #2ecc71;
+            }
+
+        .welcome {
+            font-size: 1.5em;
+            color: #fff;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="features">
+            <h2>Features</h2>
+            <div class="feature-item">Interactive Exams</div>
+            <div class="feature-item">Real-time Monitoring</div>
+            <div class="feature-item">Detailed Analytics</div>
+            <div class="feature-item">User-Friendly Interface</div>
+        </div>
+
+        <div class="welcome-container">
+            <div class="welcome">
+                <p></p>
+                <p>Simply Powerful!😍</p>
+                <p>ONLINE EXAMS</p>
+                <p>.</p>
+                <p>Easy to get started and intuitive to use. Exam.net equips you with all the power and function you need to create exams for your students, your way. Create and conduct your first exam in less than an hour.👏</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

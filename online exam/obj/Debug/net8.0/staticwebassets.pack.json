@@ -5,6 +5,14 @@
       "PackagePath": "staticwebassets\\online exam.bundle.scp.css"
     },
     {
+      "Id": "C:\\Users\\khale\\OneDrive\\Desktop\\Project_OnlineExam\\online exam\\online exam\\wwwroot\\css\\Dashboard.css",
+      "PackagePath": "staticwebassets\\css\\Dashboard.css"
+    },
+    {
+      "Id": "C:\\Users\\khale\\OneDrive\\Desktop\\Project_OnlineExam\\online exam\\online exam\\wwwroot\\css\\PhotoUbload.css",
+      "PackagePath": "staticwebassets\\css\\PhotoUbload.css"
+    },
+    {
       "Id": "C:\\Users\\khale\\OneDrive\\Desktop\\Project_OnlineExam\\online exam\\online exam\\wwwroot\\css\\site.css",
       "PackagePath": "staticwebassets\\css\\site.css"
     },

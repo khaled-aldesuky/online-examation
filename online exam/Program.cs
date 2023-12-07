@@ -34,7 +34,7 @@ namespace online_exam
 
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Login}/{action=Signin}/{id?}");
+                pattern: "{controller=Home}/{action=Index}/{id?}");
 
             app.Run();
         }

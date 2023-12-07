@@ -252,3 +252,4 @@ C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\bin\D
 C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
 C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\obj\Debug\net8.0\scopedcss\Views\Shared\DashBoard.cshtml.rz.scp.css
