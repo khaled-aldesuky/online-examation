@@ -2,6 +2,8 @@
 using Microsoft.AspNetCore.Mvc;
 using online_exam.Data;
 using Microsoft.EntityFrameworkCore;
+using System.Text;
+using System.Security.Cryptography;
 namespace online_exam.Controllers
 {
     public class LoginController : Controller
@@ -16,10 +18,12 @@ namespace online_exam.Controllers
         {
             db = context;
         }
+
         public IActionResult Signup()
         {
             return View(new User());
         }
+
         [HttpPost]
         public IActionResult Signup(User user)
         {
@@ -31,17 +35,24 @@ namespace online_exam.Controllers
             }
             if (ModelState.IsValid)
             {
-                string hashedPassword = BCrypt.Net.BCrypt.HashPassword(user.Password);
-                string hashedRepeatPassword = BCrypt.Net.BCrypt.HashPassword(user.RepeatPassword);
-                user.Password = hashedPassword;
-                user.RepeatPassword = hashedRepeatPassword;
-                db.User.Add(user);
-                db.SaveChanges();
-               
-                return RedirectToAction("Signin", "Login");
+                if (user.Password == user.RepeatPassword)
+                {
+                    user.Password = HashPassword(user.Password);
+                    user.RepeatPassword = HashPassword(user.RepeatPassword);
+
+                    db.User.Add(user);
+                    db.SaveChanges();
+                    return RedirectToAction("Signin", "Login");
+                }
+                else
+                {
+                    ViewBag.Message = "Password and confirm password do not match.";
+                    return View(user);
+                }
             }
             return View(user);
         }
+
         public IActionResult Signin()
         {
             return View();
@@ -50,19 +61,20 @@ namespace online_exam.Controllers
         [HttpPost]
         public IActionResult Signin(User model)
         {
-            var decrypt = model.Password;
-            var User = db.User.Where(x => x.Email == model.Email && x.Password == model.Password).FirstOrDefault();
+            
+            var user = db.User.FirstOrDefault(x => x.Email == model.Email);
 
-            bool PasswordMatch = BCrypt.Net.BCrypt.Verify(decrypt, model.Password);
 
-            if (User != null && PasswordMatch)
+            if (user != null && user.Password == HashPassword(model.Password))
             {
-                HttpContext.Session.SetInt32("ID", model.UserId);
-                return RedirectToAction("Dashboard", "Dashboard");
+               // HttpContext.Session.SetInt32("ID", model.UserId);
+                return RedirectToAction("Index", "Home");
             }
             else
             {
-                ModelState.TryAddModelError("", "Invalid Email or Password");
+                if (user == null) { ModelState.AddModelError("Email", "Invalid Email or Password"); }
+                else {ModelState.AddModelError("Password", "Invalid Email or Password"); }
+
             }
             return View(model);
         }
@@ -77,8 +89,16 @@ namespace online_exam.Controllers
 
         public IActionResult Logout()
         {
-            HttpContext.Session.Clear();
+          //  HttpContext.Session.Clear();
             return View();
+        }
+        private string HashPassword(string password)
+        {
+            using (SHA256 sha256 = SHA256.Create())
+            {
+                byte[] hashedBytes = sha256.ComputeHash(Encoding.UTF8.GetBytes(password));
+                return Convert.ToBase64String(hashedBytes);
+            }
         }
     }
 }

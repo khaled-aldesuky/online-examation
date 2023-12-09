@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 using BCrypt.Net;
 namespace online_exam.Models;
 
@@ -9,6 +10,8 @@ public partial class User
     public string FirstName { get; set; }
     [Required]
     public string LastName { get; set; }
+    [Required]
+    [RegularExpression("^[0-9]+$", ErrorMessage = "Please enter a valid phone number.")]
     public string PhoneNumber { get; set; }
     [Required]
     [RegularExpression(".+\\@.+\\..+", ErrorMessage = "Please Enter Valid E-mail")]
@@ -23,8 +26,10 @@ public partial class User
     
     [Required]
     public string UserType { get; set; }
-    
-    [Required]
+
+    [Required(ErrorMessage = "Please choose the Profile Photo")]
+    [Display(Name = "Profile Photo")]
+    [NotMapped]
     public string Photo { get; set; }
 
     public virtual ICollection<UserExamAttempt> UserExamAttempts { get; set; } = new List<UserExamAttempt>();
