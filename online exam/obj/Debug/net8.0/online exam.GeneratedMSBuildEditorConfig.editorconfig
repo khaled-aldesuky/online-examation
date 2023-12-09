@@ -26,6 +26,14 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam
 build_property._RazorSourceGeneratorDebug = 
 
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Course/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Course/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ291cnNlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Dashboard/Dashboard.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXERhc2hib2FyZC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
@@ -42,8 +50,24 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXFByb2ZpbGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Doctor/CreateExam.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jdG9yXENyZWF0ZUV4YW0uY3NodG1s
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Exam/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhhbVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Exam/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhhbVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Exam/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhhbVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Exam/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhhbVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Exam/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhhbVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Home/Index.cshtml]
@@ -72,10 +96,6 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Login/Welcome.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cV2VsY29tZS5jc2h0bWw=
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/RecordingExam/Recording.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVjb3JkaW5nRXhhbVxSZWNvcmRpbmcuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/khale/OneDrive/Desktop/Project_OnlineExam/online exam/online exam/Views/Shared/Error.cshtml]

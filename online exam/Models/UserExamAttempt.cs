@@ -9,9 +9,9 @@ public partial class UserExamAttempt
     [Key]
     public int AttemptId { get; set; }
 
- //   public int? UserId { get; set; }
+    public int? UserId { get; set; }
 
-   // public int? ExamId { get; set; }
+    public int? ExamId { get; set; }
 
     public DateTime? StartTime { get; set; }
 

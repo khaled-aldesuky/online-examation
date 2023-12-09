@@ -1,7 +1,7 @@
 ﻿@model online_exam.Models.User
 
 @{
-    ViewData["Title"] = "Sin In";
+    ViewData["Title"] = "Sign In";
 }
 
 <div class="container mt-5">
@@ -11,7 +11,7 @@
                 <div class="card-body">
                     <h1 class="card-title text-center">Sign in</h1>
                     <hr />
-                    <form asp-controller="Dashboard" asp-action="Dashboard" method="post">
+                    <form method="post">
                         <input type="hidden" asp-for="UserId" />
 
                         <div class="form-group">

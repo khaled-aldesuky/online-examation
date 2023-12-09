@@ -265,3 +265,4 @@ C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\bin\D
 C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\bin\Debug\net8.0\ICSharpCode.SharpZipLib.dll
 C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\bin\Debug\net8.0\SixLabors.Fonts.dll
 C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+C:\Users\khale\OneDrive\Desktop\Project_OnlineExam\online exam\online exam\obj\Debug\net8.0\online exam.sourcelink.json
