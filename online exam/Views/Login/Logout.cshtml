@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Exam Home</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f1f1f1f00; /* Light gray background */
+            color: #333; /* Dark text color */
+        }
+
+        header {
+            background-color: #1c1e21; /* Dark blue header background */
+            color: #ecf0f1; /* Light text color */
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Box shadow for header */
+            position: relative; /* Set position to relative */
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row; /* Divide the page into two columns */
+            margin: 20px;
+            justify-content: space-between; /* Add space between the two sections */
+            height: 100vh; /* Set height to 100% of the viewport height */
+        }
+
+        .features {
+            background-color: #fff; /* White background for features */
+            color: #111; /* Dark text color for features */
+            width: 50%; /* Take up half of the page width */
+            padding: 40px; /* Add padding for content */
+            text-align: center; /* Align text to the left */
+        }
+
+        .feature-item {
+            border-radius: 20px; /* Oval shape */
+            background-color: #3498db; /* Blue color for feature items */
+            padding: 20px; /* Adjust padding */
+            margin-bottom: 20px; /* Add space between feature items */
+        }
+
+        .welcome-container {
+            width: 65%; /* Take up the other half of the page width */
+            text-align: center;
+            padding: 70px; /* Add padding for content */
+            position: relative; /* Set position to relative */
+            background-color: #111; /* Black background for the right half */
+        }
+
+        .cta {
+            text-align: right; /* Align buttons to the right */
+            position: absolute; /* Set position to absolute */
+            top: 10px; /* Place buttons 10px from the top */
+            right: 0px; /* Place buttons 10px from the right */
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 14px;
+            padding: 15px 30px;
+            text-decoration: none;
+            color: #fff;
+            border: none;
+            border-radius: 50px; /* Make the button oval */
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn-login {
+            background-color: #27ae60; /* Green button background */
+        }
+
+        .btn-register {
+            background-color: #3498db; /* Blue button background */
+        }
+
+            /* Style changes on hover */
+            .btn:hover, .btn-register:hover {
+                background-color: #2ecc71; /* Light green background on hover */
+            }
+
+        .welcome {
+            font-size: 1.5em; /* Increased font size */
+            color: #fff; /* White color for welcome text */
+            margin-top: 20px; /* Margin added to move the message down */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="cta">
+            <a href="login.html" class="btn btn-login">Login</a>
+            <a href="register.html" class="btn btn-register">Register</a>
+        </div>
+        <h1 style="color: #ecf0f1;">Online Exam</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="features">
+            <h2>Features</h2>
+            <div class="feature-item">Interactive Exams</div>
+            <div class="feature-item">Real-time Monitoring</div>
+            <div class="feature-item">Detailed Analytics</div>
+            <div class="feature-item">User-Friendly Interface</div>
+        </div>
+
+        <div class="welcome-container">
+            <div class="welcome">
+                <p></p>
+                <p>Simply Powerful!😍</p>
+                <p>ONLINE EXAMS</p>
+                <p>.</p>
+                <p>Easy to get started and intuitive to use. Exam.net equips you with all the power and function you need to create exams for your students, your way. Create and conduct your first exam in less than an hour.👏</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

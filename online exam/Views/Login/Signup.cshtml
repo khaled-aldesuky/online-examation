@@ -1,0 +1,92 @@
+﻿@model online_exam.Models.User
+
+@{
+    ViewData["Title"] = "Signup";
+}
+<body>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h1 class="card-title text-center">Signup</h1>
+                    <hr />
+                    <script>
+                        document.addEventListener('DOMContentLoaded', function () {
+                            document.querySelector('form').addEventListener('submit', function (event) {
+                                var Password = document.querySelector('input[name="Password"]').value;
+                                var RepeatPassword = document.querySelector('input[name="RepeatPassword"]').value;
+
+                                if (Password !== RepeatPassword) {
+                                    alert('Passwords do not match.');
+                                    event.preventDefault();
+                                }
+                            });
+                        });
+                    </script>
+                    <form asp-controller="Login" asp-action="Signup" method="post">
+                        <input type="hidden" asp-for="UserId" />
+
+                        <div class="form-group">
+                            <label for="FirstName">First Name</label>
+                            <input type="text" asp-for="FirstName" class="form-control" required />
+                            <span class="text-danger">@Html.ValidationMessageFor(model => model.FirstName)</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="LastName">Last Name</label>
+                            <input type="text" asp-for="LastName" class="form-control" required />
+                            <span class="text-danger">@Html.ValidationMessageFor(model => model.LastName)</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="PhoneNumber">Phone Number</label>
+                            <input type="text" asp-for="PhoneNumber" class="form-control" required />
+                            <span class="text-danger">@Html.ValidationMessageFor(model => model.PhoneNumber)</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="Email">Email</label>
+                            <input type="text" asp-for="Email" class="form-control" required />
+                            <span class="text-danger">@Html.ValidationMessageFor(model => model.Email)</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="Password">Password</label>
+                            <input type="password" asp-for="Password" class="form-control" required />
+                            <span class="text-danger">@Html.ValidationMessageFor(model => model.Password)</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="RepeatPassword">Repeat Password</label>
+                            <input type="password" asp-for="RepeatPassword" class="form-control" required />
+                            <span class="text-danger">@Html.ValidationMessageFor(model => model.RepeatPassword)</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="UserType">User Type</label>
+                            <input type="text" asp-for="UserType" class="form-control" required />
+                            <span class="text-danger">@Html.ValidationMessageFor(model => model.UserType)</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="Photo">Photo</label>
+                            <div class="custom-file">
+                                <input type="file" class="custom-file-input" asp-for="Photo" name="photo" required accept="image/*  ">
+                            </div>
+                            <span class="text-danger">@Html.ValidationMessageFor(model => model.Photo)</span>
+                        </div>
+                        <br />
+                        <div class="form-group text-center">
+                            <button type="submit" class="btn btn-primary">Create Account</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <a asp-controller="Login" asp-action="Signin">Already have an account? Sign in</a>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
