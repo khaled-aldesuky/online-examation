@@ -15,6 +15,13 @@ namespace online_exam.Controllers
 
         public IActionResult Index()
         {
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
             return View();
         }
 

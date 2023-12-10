@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("online exam")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57127dbadb3f9416d781268f5195477e5ecc3fa8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0897c98d83e8207c8a22caa666794fc34c968c64")]
 [assembly: System.Reflection.AssemblyProductAttribute("online exam")]
 [assembly: System.Reflection.AssemblyTitleAttribute("online exam")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

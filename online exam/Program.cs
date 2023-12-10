@@ -8,12 +8,17 @@ namespace online_exam
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
-
+            builder.Services.AddDistributedMemoryCache();   
             // Add services to the container.
             builder.Services.AddControllersWithViews();
             builder.Services.AddDbContext<OnlineDbContext>(
                 options => { options.UseSqlServer(builder.Configuration.GetConnectionString("MyConnection")); });
-
+            builder.Services.AddSession(options =>
+            {
+                options.IdleTimeout = TimeSpan.FromSeconds(5);
+                options.Cookie.HttpOnly = true;
+                options.Cookie.IsEssential = true;
+            });
             builder.Services.AddSession();
 
             var app = builder.Build();
@@ -29,7 +34,7 @@ namespace online_exam
 
             app.UseHttpsRedirection();
             app.UseStaticFiles();
-
+            app.UseSession();
             app.UseRouting();
 
             app.UseAuthorization();

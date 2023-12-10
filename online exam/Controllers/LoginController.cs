@@ -4,6 +4,7 @@ using online_exam.Data;
 using Microsoft.EntityFrameworkCore;
 using System.Text;
 using System.Security.Cryptography;
+using Microsoft.AspNetCore.Http;
 namespace online_exam.Controllers
 {
     public class LoginController : Controller
@@ -67,7 +68,8 @@ namespace online_exam.Controllers
 
             if (user != null && user.Password == HashPassword(model.Password))
             {
-               // HttpContext.Session.SetInt32("ID", model.UserId);
+                HttpContext.Session.SetString("Email", model.Email);
+                HttpContext.Session.SetString("Password", model.Password);
                 return RedirectToAction("Index", "Home");
             }
             else
@@ -84,19 +86,12 @@ namespace online_exam.Controllers
             return View(model);
         }
 
-        public IActionResult Welcome()
-        {
-            ViewBag.Message = "Success Login";
-          //  ViewBag.Message2 = HttpContext.Session.GetString("UserName");
-
-            return View();
-        }
-
         public IActionResult Logout()
         {
-          //  HttpContext.Session.Clear();
+            HttpContext.Session.Clear();
             return View();
         }
+
         private string HashPassword(string password)
         {
             using (SHA256 sha256 = SHA256.Create())

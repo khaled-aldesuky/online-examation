@@ -15,6 +15,13 @@ namespace online_exam.Controllers
         }
         public ActionResult Index()
         {
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
             List<Course> courses;
             courses = db.Course.ToList();
             return View(courses);
@@ -22,12 +29,26 @@ namespace online_exam.Controllers
     
         public ActionResult Create()
         {
-                return View();
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
+            return View();
         }
 
         [HttpPost]
         public ActionResult Create(Course course)
         {
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
             db.Course.Add(course);
             db.SaveChanges();
 

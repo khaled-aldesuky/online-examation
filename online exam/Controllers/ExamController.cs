@@ -15,22 +15,33 @@ namespace Online_Exam.Controllers
             db = context;
         }
 
-        // READ: Display all questions
         public IActionResult Index()
         {
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
             List<Exam> exam = db.Exam.ToList();
             return View(exam);
         }
 
-        // CREATE: Display the form to create a new question
         [HttpGet]
         public IActionResult Create()
         {
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
             Exam exam = new ();
             return View(exam);
         }
 
-        // CREATE: Process the form submission to create a new question
         [HttpPost]
         public IActionResult Create(Exam exam)
         {
@@ -44,9 +55,15 @@ namespace Online_Exam.Controllers
             return View(exam);
         }
 
-        // READ: Display details of a specific question
         public IActionResult Details(int id)
         {
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
             Exam exam = db.Exam.Find(id);
 
             if (exam == null)
@@ -57,10 +74,16 @@ namespace Online_Exam.Controllers
             return View(exam);
         }
 
-        // UPDATE: Display the form to edit a question
         [HttpGet]
         public IActionResult Edit(int id)
         {
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
             Exam exam = db.Exam.Find(id);
 
             if (exam == null)
@@ -71,7 +94,6 @@ namespace Online_Exam.Controllers
             return View(exam);
         }
 
-        // UPDATE: Process the form submission to edit a question
         [HttpPost]
         public IActionResult Edit(Exam exam)
         {
@@ -85,10 +107,16 @@ namespace Online_Exam.Controllers
             return View(exam);
         }
 
-        // DELETE: Display the confirmation page to delete a question
         [HttpGet]
         public IActionResult Delete(int id)
         {
+            var name = HttpContext.Session.GetString("Email");
+            var password = HttpContext.Session.GetString("Password");
+
+            if (string.IsNullOrEmpty(name) && string.IsNullOrEmpty(password))
+            {
+                return RedirectToAction("Signin", "Login");
+            }
             Exam exam = db.Exam.Find(id);
 
             if (exam == null)
@@ -99,7 +127,6 @@ namespace Online_Exam.Controllers
             return View(exam);
         }
 
-        // DELETE: Process the form submission to delete a question
         [HttpPost, ActionName("Delete")]
         public IActionResult DeleteConfirmed(int id)
         {
