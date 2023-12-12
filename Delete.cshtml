@@ -1,0 +1,27 @@
+﻿<!-- Views/Course/Delete.cshtml -->
+@model online_exam.Models.Course
+
+@{
+    ViewData["Title"] = "Delete";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h2>Delete Course</h2>
+
+<form asp-action="Delete">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <input type="hidden" asp-for="CourseId" />
+
+    <p>Are you sure you want to delete this course?</p>
+
+    <div class="form-group">
+        <label asp-for="CourseName"></label>
+        <input asp-for="CourseName" class="form-control" readonly >
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Description"></label>
+        <textarea asp-for="Description" class="form-control" readonly ></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-danger">Delete</button>
+</form>

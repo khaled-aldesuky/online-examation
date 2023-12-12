@@ -1,0 +1,20 @@
+﻿@model Exam
+
+<h2>Edit Exam</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    @Html.HiddenFor(model => model.ExamId)
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Title)
+        @Html.TextBoxFor(model => model.Title, new { @class = "form-control" })
+        @Html.ValidationMessageFor(model => model.Title)
+    </div>
+
+    <!-- Add other attributes as needed -->
+
+    <button type="submit" class="btn btn-primary">Save Changes</button>
+}

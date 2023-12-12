@@ -1,0 +1,19 @@
+﻿@model Exam
+
+<h2>Create Exam</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Title)
+        @Html.TextBoxFor(model => model.Title, new { @class = "form-control" })
+        @Html.ValidationMessageFor(model => model.Title)
+    </div>
+
+    <!-- Add other attributes as needed -->
+
+    <button type="submit" class="btn btn-primary">Create</button>
+}
+
